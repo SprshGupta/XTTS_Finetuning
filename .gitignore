@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Model weights & base model downloads
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+**/run/training/XTTS_v2_files/
+
+# Training outputs (keep config.json of runs)
+**/run/training/**/events.out.tfevents*
+**/run/training/**/*.log
+**/run/training/**/train_*.txt
+
+# Datasets & generated audio
+Dataset/
+datasets/
+outputs/
+output.wav
+xtts-ft.wav
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.log
